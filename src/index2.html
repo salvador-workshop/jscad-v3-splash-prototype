@@ -65,16 +65,26 @@
       <h2>Create 3D designs by writing simple code</h2>
       <details>
         <summary>Example of the JSCAD logo</summary>
-        <p>
-          Starts by creating a text file in the editor of your choice. Save it with a .js file extension,
-          and when you are ready, drag it onto the JSCAD modeling window.
-        </p>
-        <p><a href="#" class="secondary" onclick="event.preventDefault()">Try it</a></p>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;height:100px;margin:10px">
+          <p style="margin:5px">
+            Start by creating a text file in the editor of your choice. Save it with a .js file extension,
+            and when you are ready, drag it onto the JSCAD modeling window.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="https://openjscad.xyz/" target="_blank" class="secondary">Try it</a></p>
+        </div>
       </details>
+
       <details>
         <summary>Reuse other JSCAD designs</summary>
-        <p>TBD ... add code and viewer</p>
-        <p><a href="#" class="secondary" onclick="event.preventDefault()">Try it</a></p>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;height:100px;margin:10px">
+          <p style="margin:5px">
+            Find a design at <a href="https://www.npmjs.com/search?q=keywords%3Ajscad" target="_blank">NPM.org</a>, and import it. Then use the imported design
+            to create any number of parts.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="https://openjscad.xyz/" target="_blank" class="secondary">Try it</a></p>
+        </div>
       </details>
     </section>
 
@@ -84,60 +94,84 @@
       <h2>Export designs for printing</h2>
       <details>
         <summary>Export STL meshes for simple 3D printing</summary>
-        <p>TBD ... add code and viewer</p>
-        <button class="secondary" onclick="window.location.href='https://openjscad.xyz';">Try it online</button>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;height:100px;margin:10px">
+          <p style="margin:5px">
+            All 3D slicers support STL meshes.
+            Just select STL from the list of supported formats, and export.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="https://openjscad.xyz/" target="_blank" class="secondary">Try it</a></p>
+        </div>
       </details>
+
       <details>
         <summary>Export 3MF packages for multi-color 3D printing</summary>
-        <p>TBD ... add code and viewer</p>
-        <p><a href="#" class="secondary" onclick="event.preventDefault()">Try it</a></p>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;height:100px;margin:10px">
+          <p style="margin:5px">
+            Many 3D slicers support 3MF packages, which allows multi-part, multi-color 3D printing.
+            Just select 3MF from the list of supported formats, and export.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="https://openjscad.xyz/" target="_blank" class="secondary">Try it</a></p>
+        </div>
       </details>
+
+      </details>
+
       <details>
         <summary>Supported formats</summary>
+        <p style="margin:5px">
+          JSCAD supports all the standard file formats for 3D printing, mesh exchange, and design sharing.
+        </p>
         <div class="overflow-auto">
           <table class="striped">
             <thead>
               <tr>
                 <th scope="col">Format</th>
-                <th scope="col">Website</th>
                 <th scope="col">Notes</th>
+                <th scope="col">Reference</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>AMF</td>
-                <td>Cell2</td>
                 <td>Additive Manufacturing format for 3D objects</td>
+                <td><a href="https://en.wikipedia.org/wiki/Additive_Manufacturing_File_Format" target="_blank" class="secondary">Wikipedia: AMF<a></td>
               </tr>
               <tr>
                 <td>DXF</td>
-                <td>Cell2</td>
                 <td>AutoCad Drawing Interchange format for 2D and 3D objects</td>
+                <td><a href="https://en.wikipedia.org/wiki/AutoCAD_DXF" target="_blank" class="secondary">Wikipedia: DXF<a></td>
               </tr>
               <tr>
                 <td>JSON</td>
-                <td>Cell2</td>
                 <td>JSON (JavaScript Object Notation) is a lightweight data-interchange format</td>
+                <td><a href="https://www.json.org/json-en.html" target="_blank" class="secondary">JSON.org<a></td>
               </tr>
               <tr>
                 <td>OBJ</td>
-                <td>Cell2</td>
                 <td>Wavefront Geometry File format </td>
+                <td><a href="https://en.wikipedia.org/wiki/Wavefront_.obj_file" target="_blank" class="secondary">Wikipedia: OBJ<a></td>
               </tr>
               <tr>
                 <td>STl</td>
-                <td>Cell2</td>
                 <td>STL format for the surface geometry of 3D objects</td>
+                <td><a href="https://en.wikipedia.org/wiki/STL_(file_format)" target="_blank" class="secondary">Wikipedia: STL<a></td>
               </tr>
               <tr>
                 <td>SVG</td>
-                <td>Cell2</td>
                 <td>Scalable Vector Graphics for 2D objects </td>
+                <td><a href="https://www.w3.org/TR/SVG/" target="_blank" class="secondary">W3C SVG Standard<a></td>
               </tr>
               <tr>
                 <td>X3D</td>
-                <td>Cell2</td>
                 <td>Web3D format for 3D objects</td>
+                <td><a href="http://www.web3d.org/x3d/what-x3d" target="_blank" class="secondary">Web3D.org<a></td>
+              </tr>
+              <tr>
+                <td>3MF</td>
+                <td>3MF format for 3D printing</td>
+                <td><a href="https://3mf.io/" target="_blank" class="secondary">3MF.io<a></td>
               </tr>
             </tbody>
           </table>
@@ -161,7 +195,7 @@
       </details>
       <details>
         <summary>Include other Javascript libraries</summary>
-        <p>Add one of the thousands of available Javascript packages to any design.</p>
+        <p>Add one of the millions of available Javascript packages to any design.</p>
         <p><a href="#" class="secondary" onclick="event.preventDefault()">Try it</a></p>
       </details>
     </section>
