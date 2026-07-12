@@ -54,6 +54,7 @@
         <h3>Create 3D designs using JavaScript</h3>
         <p class="grid">
           <button onclick="window.location.href='guide.html';">Learn JSCAD</button>
+          <button onclick="window.location.href='v2/index.html';" class="contrast">Start Designing</button>
           <button onclick="window.location.href='reference.html';" class="secondary">API Reference</button>
         </p>
       </section>
@@ -66,24 +67,26 @@
       <details>
         <summary>Example of the JSCAD logo</summary>
         <div role="group">
-          <img src="images/OpenJSCAD01.jpg" style="width:100px;height:100px;margin:10px">
+          <img src="images/jscad.example.png" style="width:100px;max-width:10%;height:auto;margin:10px">
           <p style="margin:5px">
             Start by creating a text file in the editor of your choice. Save it with a .js file extension,
-            and when you are ready, drag it onto the JSCAD modeling window.
+            and when you are ready, drag it onto the JSCAD modeling window. 
+            Here's the file for the JSCAD Logo <a href="projects/jscad.example.js" download>Download</a>
           </p>
-          <p style="width:100px;;margin:5px;"><a href="https://openjscad.xyz/" target="_blank" class="secondary">Try it</a></p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
         </div>
       </details>
 
       <details>
         <summary>Reuse other JSCAD designs</summary>
         <div role="group">
-          <img src="images/OpenJSCAD01.jpg" style="width:100px;height:100px;margin:10px">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;max-width:10%;height:auto;margin:10px">
           <p style="margin:5px">
-            Find a design at <a href="https://www.npmjs.com/search?q=keywords%3Ajscad" target="_blank">NPM.org</a>, and import it. Then use the imported design
-            to create any number of parts.
+            Find a design at <a href="https://www.npmjs.com/search?q=keywords%3Ajscad" target="_blank">NPM.org</a>, and import it.
+            Then use the imported design to create any number of parts.
+            Here's the file for the JSCAD design <a href="projects/jscad.example.js" download>Download</a>
           </p>
-          <p style="width:100px;;margin:5px;"><a href="https://openjscad.xyz/" target="_blank" class="secondary">Try it</a></p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
         </div>
       </details>
     </section>
@@ -95,24 +98,24 @@
       <details>
         <summary>Export STL meshes for simple 3D printing</summary>
         <div role="group">
-          <img src="images/OpenJSCAD01.jpg" style="width:100px;height:100px;margin:10px">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;max-width:10%;height:auto;margin:10px">
           <p style="margin:5px">
             All 3D slicers support STL meshes.
             Just select STL from the list of supported formats, and export.
           </p>
-          <p style="width:100px;;margin:5px;"><a href="https://openjscad.xyz/" target="_blank" class="secondary">Try it</a></p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
         </div>
       </details>
 
       <details>
         <summary>Export 3MF packages for multi-color 3D printing</summary>
         <div role="group">
-          <img src="images/OpenJSCAD01.jpg" style="width:100px;height:100px;margin:10px">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;max-width:10%;height:auto;margin:10px">
           <p style="margin:5px">
             Many 3D slicers support 3MF packages, which allows multi-part, multi-color 3D printing.
             Just select 3MF from the list of supported formats, and export.
           </p>
-          <p style="width:100px;;margin:5px;"><a href="https://openjscad.xyz/" target="_blank" class="secondary">Try it</a></p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
         </div>
       </details>
 
@@ -154,14 +157,14 @@
                 <td><a href="https://en.wikipedia.org/wiki/Wavefront_.obj_file" target="_blank" class="secondary">Wikipedia: OBJ<a></td>
               </tr>
               <tr>
-                <td>STl</td>
+                <td>STL</td>
                 <td>STL format for the surface geometry of 3D objects</td>
                 <td><a href="https://en.wikipedia.org/wiki/STL_(file_format)" target="_blank" class="secondary">Wikipedia: STL<a></td>
               </tr>
               <tr>
                 <td>SVG</td>
                 <td>Scalable Vector Graphics for 2D objects </td>
-                <td><a href="https://www.w3.org/TR/SVG/" target="_blank" class="secondary">W3C SVG Standard<a></td>
+                <td><a href="https://www.w3.org/TR/SVG/" target="_blank" class="secondary">SVG Standard<a></td>
               </tr>
               <tr>
                 <td>X3D</td>
@@ -185,18 +188,49 @@
       <h2>Create complex 3D designs</h2>
       <details>
         <summary>Create projects with multiple parts</summary>
-        <p>TBD ... add code and viewer</p>
-        <p><a href="#" class="secondary" onclick="event.preventDefault()">Try it</a></p>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            Need more? Complex designs always require parts. 
+            JSCAD supports folders which can have any number of parts. 
+            Assemble or create the parts, drop them into folder. and use them to create a super design. 
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
+        </div>
       </details>
+
       <details>
         <summary>Use STL, Fonts, SVG files inside designs</summary>
-        <p>TBD ... add code and viewer</p>
-        <p><a href="#" class="secondary" onclick="event.preventDefault()">Try it</a></p>
+        <div role="group">
+          <img src="images/spinners.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            Grab any STL file from Thingiverse or Printables, and use the STL mesh (shape) in designs.
+            Move it, join it, cut it. It's all possible. 
+            Here's the spinners project to get started <a href="projects/spinners.zip" download>Download</a>
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
+        </div>
+
+        <div role="group">
+          <img src="images/panda.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            SVG files can also be imported. Bring in one of the super cool SVG images, and extrude it to 3D.
+            Then add the 3D shape to personalize designs.
+            Here's the panda project to get started <a href="projects/panda.zip" download>Download</a>
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
+        </div>
       </details>
+
       <details>
         <summary>Include other Javascript libraries</summary>
-        <p>Add one of the millions of available Javascript packages to any design.</p>
-        <p><a href="#" class="secondary" onclick="event.preventDefault()">Try it</a></p>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            There are no limitations. Add math, statistics, images, etc.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
+        </div>
       </details>
     </section>
 
@@ -206,11 +240,32 @@
       <h2>Do even more with JSCAD</h2>
       <details>
         <summary>Embed JSCAD in websites</summary>
-        <p>TBD ... add code and viewer</p>
+        <div role="group">
+          <iframe src="https://mod.seblee.me/" title="Prusa Face Shield RC3 Modifier" style="width:300px;max-width:50%;margin:10px"></iframe>
+          <p style="margin:5px">
+            Create a simple website using the website components of JSCAD.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="https://mod.seblee.me/" target="_blank" class="secondary">Jump to site</a></p>
+        </div>
+
+        <div role="group">
+          <iframe src="https://rcplanediy.com/" title="RC Plane DIY" style="margin:10px"></iframe>
+          <p style="margin:5px">
+            Create a custom website using the core components of JSCAD.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="https://rcplanediy.com/" target="_blank" class="secondary">Jump to site</a></p>
+        </div>
       </details>
+
       <details>
         <summary>Use JSCAD in command line tools</summary>
-        <p>TBD ... add code and viewer</p>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            tbw
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/index.html" target="_blank" class="secondary">Try it</a></p>
+        </div>
       </details>
     </section>
 
