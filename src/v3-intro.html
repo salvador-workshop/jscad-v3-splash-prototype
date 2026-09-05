@@ -6,7 +6,7 @@
     <meta name="keywords" content="jscad, openjscad, javascript, typescript, cad, svg, stl, obj, csg, 3mf, 3d-design, 2d-design">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <title>JSCAD - V3 Introductiont</title>
+    <title>JSCAD - V3 Introduction</title>
     <meta name="description" content="JSCAD is an open source set of modular, browser and command line tools for creating parametric 2D and 3D CAD designs with JavaScript code.">
 
     <!-- Pico.css -->
@@ -30,15 +30,14 @@
       <h2>Introduction</h2>
       <p style="margin:5px">
         JavaScript has finally matured as a language and as a global community.
-        We are finally seeing the last of Google COMMONJS and the creation of NODE packages.
+        Today, JavaScript is the most widely used programming language on GitHub, and boasting over 2 million packages available on NPM.
+        Furthermore, a highly active ECMA committee continues to drive continuous improvements to the language.
         <br>
         <br>
-        Now, we have the JavaScript ECMAScript standard which is the most widely used programming language on Github.
-        As well as over 2 million packages available at NPM.
-        And there's a very active ECMA committee making improvements to the JavaScript language.
+        And, we are finally seeing the decline of CommonJS in favor of native ES modules.
         <br>
         <br>
-        It's time for JSCAD designs to move forward but there are somethings you should know.
+        It's time for JSCAD designs to move forward, but there are some things you should know.
       </p>
     </section>
 
@@ -48,15 +47,15 @@
       <h2>What to expect</h2>
       <ul>
         <li>JavaScript language support for import / export.</li>
-        <li>Performance boots for demanding designs, across most of the modeling library.</li>
+        <li>Performance boosts for demanding designs, across most of the modeling library.</li>
         <li>An improved API which is flat, allowing easy access to the common primitives, transforms, etc.</li>
         <li>A vastly improved JSCAD UI for creating designs.</li>
         <li>Improved serializers and deserializers for file formats, including full support for 3MF.</li>
-        <li>The ability to import any JavaScript package from NPM; including other JSCAD designs, math libs, etc.</li>
+        <li>The ability to import any JavaScript package from NPM, including other JSCAD designs, math libraries, etc.</li>
       </ul>
       <p style="margin:5px">
-        Please try all the examples, and get a feel for what's new.
-        Let us know if you have any issues.
+        Please try all the examples and get a feel for what's new.
+        Let us know if you have any issues!
       </p>
     </section>
 
@@ -68,9 +67,9 @@
       <details>
         <summary>Designs must become ES modules</summary>
         <p style="margin:5px">
-          The old require() stetements need to be replaced with import() statements.
+          The old require() statements need to be replaced with import() statements.
           <br>
-          In addition, the old names spaces can be dropped.
+          In addition, the old namesspaces can be dropped.
           All the functions for primitives, operations, etc are available directly.
           <br>
           NOTE: The old V2 namespaces should be considered obsolete.
@@ -88,7 +87,7 @@ import { cuboid, subtract } from '@jscad/modeling'
         <summary>V3 geometry is not the same</summary>
         <p style="margin:5px">
           In order to improve performance, there have been some changes.
-          If your designs are using the data structures then please take note as changes may be required.
+          If your designs are using the internal data structures then please take note as changes may be required.
         </p>
         <div role="group">
           <table class="striped">
@@ -146,7 +145,7 @@ import { cuboid, subtract } from '@jscad/modeling'
       <details>
         <summary>Subtle changes in the API</summary>
         <p style="margin:5px">
-          If you find some strange results review the V3 API documenttion,
+          If you find some strange results review the V3 API documentation,
           as non-camelCase parameter names were corrected.
           <br>
           Please let us know if the following list is missing something.
@@ -166,9 +165,9 @@ import { cuboid, subtract } from '@jscad/modeling'
       <details>
         <summary>Obsolete functions in the API</summary>
         <p style="margin:5px">
-          Most of the API remains but there are obsolete functions now.
-          If your designs are using these then please take the time to make the changes.
-          The obsolete functions could go away at any time.
+          Most of the API remains intact, but some functions are now obsolete.
+          If your designs rely on these functions then please take the time to make the changes,
+          as obsolete functions may be removed in future releases.
         </p>
         <ul>
           <li>expand() has been removed, use offset()</li>
