@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <meta name="keywords" content="jscad, openjscad, javascript, typescript, cad, svg, stl, obj, csg, 3mf, 3d-design, 2d-design">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>JSCAD - V3 Introduction</title>
+    <meta name="description" content="JSCAD is an open source set of modular, browser and command line tools for creating parametric 2D and 3D CAD designs with JavaScript code.">
+
+    <!-- Pico.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.1.1/css/pico.min.css"
+    >
+  </head>
+
+  <body>
+
+    <header class="container" style="max-height: 2em;">
+      <h1 style="text-align: center;">
+        <a href="v3/" class="contrast" target="_blank">JUMP TO JSCAD V3 BETA UI</a>
+      </h1>
+    </header>
+
+    <hr/>
+
+    <section class="container">
+      <h2>Introduction</h2>
+      <p style="margin:5px">
+        JavaScript has finally matured as a language and as a global community.
+        Today, JavaScript is the most widely used programming language on GitHub, and boasting over 2 million packages available on NPM.
+        Furthermore, a highly active ECMA committee continues to drive continuous improvements to the language.
+        <br>
+        <br>
+        And, we are finally seeing the decline of CommonJS in favor of native ES modules.
+        <br>
+        <br>
+        It's time for JSCAD designs to move forward, but there are some things you should know.
+      </p>
+    </section>
+
+    <hr/>
+
+    <section class="container">
+      <h2>What to expect</h2>
+      <ul>
+        <li>JavaScript language support for import / export.</li>
+        <li>Performance boosts for demanding designs, across most of the modeling library.</li>
+        <li>An improved API which is flat, allowing easy access to the common primitives, transforms, etc.</li>
+        <li>A vastly improved JSCAD UI for creating designs.</li>
+        <li>Improved serializers and deserializers for file formats, including full support for 3MF.</li>
+        <li>The ability to import any JavaScript package from NPM, including other JSCAD designs, math libraries, etc.</li>
+      </ul>
+      <p style="margin:5px">
+        Please try all the examples and get a feel for what's new.
+        Let us know if you have any issues!
+      </p>
+    </section>
+
+    <hr/>
+
+    <section class="container">
+      <h2>What to watch out for</h2>
+
+      <details>
+        <summary>Designs must become ES modules</summary>
+        <p style="margin:5px">
+          The old require() statements need to be replaced with import() statements.
+          <br>
+          In addition, the old namesspaces can be dropped.
+          All the functions for primitives, operations, etc are available directly.
+          <br>
+          NOTE: The old V2 namespaces should be considered obsolete.
+        </p>
+        <pre><code class="language-javascript">// v2
+const { cuboid } = require('@jscad/modeling').primitives
+const { subtract } = require('@jscad/modeling').booleans
+
+// v3
+import { cuboid, subtract } from '@jscad/modeling'
+        </code></pre>
+      </details>
+
+      <details>
+        <summary>V3 geometry is not the same</summary>
+        <p style="margin:5px">
+          In order to improve performance, there have been some changes.
+          If your designs are using the internal data structures then please take note as changes may be required.
+        </p>
+        <div role="group">
+          <table class="striped">
+            <thead>
+              <tr>
+                <th>Geometry</th>
+                <th>V2</th>
+                <th>V3</th>
+              </tr>
+            <thead>
+            <tbody>
+              <tr>
+                <td>geom2</td>
+                <td>{ sides: [[vec2, vec2],...] }</td>
+                <td>{ outlines: [[vec2, ...], ...] }</td>
+              </tr>
+              <tr>
+                <td>geom3</td>
+                <td>{ polygons: [poly3, ...] }</td>
+                <td>{ polygons: [poly3, ...] }</td>
+              </tr>
+              <tr>
+                <td>path2</td>
+                <td>{ points: [vec2, ...], isClosed: false }</td>
+                <td>{ points: [vec2, ...], isClosed: false }</td>
+              </tr>
+              <tr>
+                <td>path3</td>
+                <td></td>
+                <td>{ vertices: [vec3, ...], isClosed: false }</td>
+              </tr>
+              <tr>
+                <td>poly2</td>
+                <td>{ vertices: [vec2, ...] }</td>
+                <td>{ points: [vec2, ...] }</td>
+              </tr>
+              <tr>
+                <td>poly3</td>
+                <td>{ vertices: [vec3, ...] }</td>
+                <td>{ vertices: [vec3, ...] }</td>
+              </tr>
+              <tr>
+                <td>slice</td>
+                <td>{ edges: [[vec3, ...], ...] }</td>
+                <td>{ contours: [[vec3, ...], ...] }</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin:5px">
+          NOTE: The big change is geom2, which now uses outlines, i.e. array of outlines.
+        </p>
+      </details>
+
+      <details>
+        <summary>Subtle changes in the API</summary>
+        <p style="margin:5px">
+          If you find some strange results review the V3 API documentation,
+          as non-camelCase parameter names were corrected.
+          <br>
+          Please let us know if the following list is missing something.
+        </p>
+        <ul>
+          <li>geom2.create(sides) changed to geom2.create(outlines)</li>
+          <li>geom3.fromPoints() renamed to geom3.fromVertices()</li>
+          <li>geom3.fromPointsConvex() renamed to geom3.fromVerticesConvex()</li>
+          <li>geom3.toPoints() renamed to geom3.toVertices()</li>
+          <li>poly2.flip() renamed to poly2.reverse()</li>
+          <li>poly3.fromPoints() renamed to poly3.create()</li>
+          <li>poly3.fromPointsAndPlane() renamed to poly3.fromVerticesAndPlane()</li>
+          <li>slice.fromGeom2(geom2) changed to slice.fromOutlines(contours)</li>
+        </ul>
+      </details>
+
+      <details>
+        <summary>Obsolete functions in the API</summary>
+        <p style="margin:5px">
+          Most of the API remains intact, but some functions are now obsolete.
+          If your designs rely on these functions then please take the time to make the changes,
+          as obsolete functions may be removed in future releases.
+        </p>
+        <ul>
+          <li>expand() has been removed, use offset()</li>
+          <li>extrudeRectangular() has been removed</li>
+        </ul>
+      </details>
+
+    </section>
+
+    <hr/>
+
+    <section class="container" style="text-align: center;">
+      <div>
+        <img src="logo.svg" style="width: 15%; height: 15%">
+      </div>
+      <h2>And don't forget to join the JSCAD community</h2>
+      <p class="grid">
+        <button onclick="window.open('forum.html', '_blank');">JSCAD User Forum</button>
+        <button onclick="window.open('discord.html', '_blank');" class="secondary">JSCAD Discord Forum</button>
+      </p>
+    </section>
+
+    <hr/>
+      <a href="easteregg.html" style="color: transparent; text-decoration: none;">
+        Convert OpenSCAD to JSCAD
+      </a>
+    <hr/>
+
+    <footer id="footer" class="container">
+      <div class="grid">
+        <p><strong>About</strong></p>
+        <p><strong>Learn JSCAD</strong></p>
+        <p><strong>Community</strong></p>
+      </div>
+      <div class="grid">
+        <p><a href="https://github.com/jscad/OpenJSCAD.org" class="secondary" target="_blank">GitHub</a></p>
+        <p><a href="guide.html" class="secondary" target="_blank">Quick Start</a></p>
+        <p><a href="forum.html" class="secondary" target="_blank">User Forum</a></p>
+      </div>
+      <div class="grid">
+        <p><a href="https://github.com/jscad/OpenJSCAD.org/blob/master/CODE_OF_CONDUCT.md" class="secondary" target="_blank">Code of Conduct</a></p>
+        <p><a href="guide.html" class="secondary" target="_blank">User Guide</a></p>
+        <p><a href="discord.html" class="secondary" target="_blank">Discord</a></p>
+      </div>
+      <div class="grid">
+        <p><a href="#" class="secondary" target="_blank">Contributors</a></p>
+        <p><a href="reference.html" class="secondary" target="_blank">API Reference</a></p>
+        <p><a href="#" class="secondary" target="_blank">Youtube</a></p>
+      </div>
+    </footer>
+
+    <!-- Modal for pulldowns -->
+    <script src="js/modal.js"></script>
+  </body>
+</html>

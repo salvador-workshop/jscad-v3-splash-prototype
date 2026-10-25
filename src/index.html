@@ -2,10 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
+    <link rel="icon" type="image/png" href="./favicon.png">
+    <meta name="keywords" content="jscad, openjscad, javascript, typescript, cad, svg, stl, obj, csg, 3mf, 3d-design, 2d-design">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <title>Preview • Pico CSS</title>
-    <meta name="description" content="A pure HTML example, without dependencies.">
+    <title>JSCAD - Create 3D designs using Javascript</title>
+    <meta name="description" content="JSCAD is an open source set of modular, browser and command line tools for creating parametric 2D and 3D CAD designs with JavaScript code.">
 
     <!-- Pico.css -->
     <link
@@ -15,490 +17,302 @@
   </head>
 
   <body>
-    <!-- Header -->
-    <header class="container">
-      <hgroup>
-        <h1>Pico</h1>
-        <p>A pure HTML example, without dependencies.</p>
-      </hgroup>
-      <nav>
-        <ul>
-          <li>
-            <details class="dropdown">
-              <summary role="button" class="secondary">Theme</summary>
-              <ul>
-                <li><a href="#" data-theme-switcher="auto">Auto</a></li>
-                <li><a href="#" data-theme-switcher="light">Light</a></li>
-                <li><a href="#" data-theme-switcher="dark">Dark</a></li>
-              </ul>
-            </details>
-          </li>
-        </ul>
-      </nav>
+
+    <header class="container" style="max-height: 2em;">
+      <div class="grid" style="text-align: center;">
+        <a href="guide.html" class="contrast" target="_blank">Learn</a>
+        <a href="reference.html" class="contrast" target="_blank">Reference</a>
+        <a href="forum.html" class="contrast" target="_blank">Forum</a>
+        <a href="discord.html" class="contrast" target="_blank">Discord</a>
+      </div>
     </header>
-    <!-- ./ Header -->
 
-    <!-- Main -->
-    <main class="container">
-      <!-- Preview -->
-      <section id="preview">
-        <h2>Preview</h2>
-        <p>
-          Sed ultricies dolor non ante vulputate hendrerit. Vivamus sit amet suscipit sapien. Nulla
-          iaculis eros a elit pharetra egestas.
-        </p>
-        <form>
-          <div class="grid">
-            <input
-              type="text"
-              name="firstname"
-              placeholder="First name"
-              aria-label="First name"
-              required
-            >
-            <input
-              type="email"
-              name="email"
-              placeholder="Email address"
-              aria-label="Email address"
-              autocomplete="email"
-              required
-            >
-            <button type="submit">Subscribe</button>
-          </div>
-          <fieldset>
-            <label for="terms">
-              <input type="checkbox" role="switch" id="terms" name="terms">
-              I agree to the
-              <a href="#" onclick="event.preventDefault()">Privacy Policy</a>
-            </label>
-          </fieldset>
-        </form>
-      </section>
-      <!-- ./ Preview -->
+    <hr/>
 
-      <!-- Typography-->
-      <section id="typography">
-        <h2>Typography</h2>
-        <p>
-          Aliquam lobortis vitae nibh nec rhoncus. Morbi mattis neque eget efficitur feugiat.
-          Vivamus porta nunc a erat mattis, mattis feugiat turpis pretium. Quisque sed tristique
-          felis.
-        </p>
+    <section id="announce" class="container" style="text-align: center;">
+      <h2><a href="v3-intro.html" target="_blank">***** Try JSCAD V3 Beta!! *****</a></h2>
+    </section>
 
-        <!-- Blockquote-->
-        <blockquote>
-          "Maecenas vehicula metus tellus, vitae congue turpis hendrerit non. Nam at dui sit amet
-          ipsum cursus ornare."
-          <footer>
-            <cite>- Phasellus eget lacinia</cite>
-          </footer>
-        </blockquote>
+    <hr/>
 
-        <!-- Lists-->
-        <h3>Lists</h3>
-        <ul>
-          <li>Aliquam lobortis lacus eu libero ornare facilisis.</li>
-          <li>Nam et magna at libero scelerisque egestas.</li>
-          <li>Suspendisse id nisl ut leo finibus vehicula quis eu ex.</li>
-          <li>Proin ultricies turpis et volutpat vehicula.</li>
-        </ul>
-
-        <!-- Inline text elements-->
-        <h3>Inline text elements</h3>
-        <div class="grid">
-          <p><a href="#" onclick="event.preventDefault()">Primary link</a></p>
-          <p>
-            <a href="#" class="secondary" onclick="event.preventDefault()">Secondary link</a>
-          </p>
-          <p>
-            <a href="#" class="contrast" onclick="event.preventDefault()">Contrast link</a>
-          </p>
+    <section class="container">
+      <section id="preview" class="container" style="text-align: center;">
+        <div>
+          <img src="logo.svg" style="width: 15%; height: 15%">
         </div>
-        <div class="grid">
-          <p><strong>Bold</strong></p>
-          <p><em>Italic</em></p>
-          <p><u>Underline</u></p>
-        </div>
-        <div class="grid">
-          <p><del>Deleted</del></p>
-          <p><ins>Inserted</ins></p>
-          <p><s>Strikethrough</s></p>
-        </div>
-        <div class="grid">
-          <p><small>Small </small></p>
-          <p>Text <sub>Sub</sub></p>
-          <p>Text <sup>Sup</sup></p>
-        </div>
-        <div class="grid">
-          <p>
-            <abbr title="Abbreviation" data-tooltip="Abbreviation">Abbr.</abbr>
-          </p>
-          <p><kbd>Kbd</kbd></p>
-          <p><mark>Highlighted</mark></p>
-        </div>
-
-        <!-- Headings-->
-        <h3>Heading 3</h3>
-        <p>
-          Integer bibendum malesuada libero vel eleifend. Fusce iaculis turpis ipsum, at efficitur
-          sem scelerisque vel. Aliquam auctor diam ut purus cursus fringilla. Class aptent taciti
-          sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.
-        </p>
-        <h4>Heading 4</h4>
-        <p>
-          Cras fermentum velit vitae auctor aliquet. Nunc non congue urna, at blandit nibh. Donec ac
-          fermentum felis. Vivamus tincidunt arcu ut lacus hendrerit, eget mattis dui finibus.
-        </p>
-        <h5>Heading 5</h5>
-        <p>
-          Donec nec egestas nulla. Sed varius placerat felis eu suscipit. Mauris maximus ante in
-          consequat luctus. Morbi euismod sagittis efficitur. Aenean non eros orci. Vivamus ut diam
-          sem.
-        </p>
-        <h6>Heading 6</h6>
-        <p>
-          Ut sed quam non mauris placerat consequat vitae id risus. Vestibulum tincidunt nulla ut
-          tortor posuere, vitae malesuada tortor molestie. Sed nec interdum dolor. Vestibulum id
-          auctor nisi, a efficitur sem. Aliquam sollicitudin efficitur turpis, sollicitudin
-          hendrerit ligula semper id. Nunc risus felis, egestas eu tristique eget, convallis in
-          velit.
-        </p>
-
-        <!-- Medias-->
-        <figure>
-          <img
-            src="img/aleksandar-jason-a562ZEFKW8I-unsplash-2000x1000.jpg"
-            alt="Minimal landscape"
-          >
-          <figcaption>
-            Image from
-            <a href="https://unsplash.com/photos/a562ZEFKW8I" target="_blank">unsplash.com</a>
-          </figcaption>
-        </figure>
-      </section>
-      <!-- ./ Typography-->
-
-      <!-- Buttons-->
-      <section id="buttons">
-        <h2>Buttons</h2>
+        <h1>JSCAD</h1>
+        <h3>Create 3D designs using JavaScript</h3>
         <p class="grid">
-          <button>Primary</button>
-          <button class="secondary">Secondary</button>
-          <button class="contrast">Contrast</button>
-        </p>
-        <p class="grid">
-          <button class="outline">Primary outline</button>
-          <button class="outline secondary">Secondary outline</button>
-          <button class="outline contrast">Contrast outline</button>
+          <button onclick="window.open('guide.html', '_blank');">Learn JSCAD</button>
+          <button onclick="window.open('v2/', '_blank');" class="contrast">Start Designing</button>
+          <button onclick="window.open('reference.html', '_blank');" class="secondary">API Reference</button>
         </p>
       </section>
-      <!-- ./ Buttons -->
+    </section>
 
-      <!-- Form elements-->
-      <section id="form">
-        <form>
-          <h2>Form elements</h2>
+    <hr/>
 
-          <!-- Search -->
-          <label for="search">Search</label>
-          <input type="search" id="search" name="search" placeholder="Search">
+    <section class="container">
+      <h2>Create 3D designs by writing simple code</h2>
+      <details>
+        <summary>Example of the JSCAD logo</summary>
+        <div role="group">
+          <img src="images/jscad.example.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            Start by creating a text file in the editor of your choice. Save it with a .js file extension,
+            and when you are ready, drag it onto the JSCAD modeling window. 
+            <br>
+            Here's the file for the JSCAD Logo design <a href="projects/jscad.example.js" download>Download</a>
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
+      </details>
 
-          <!-- Text -->
-          <label for="text">Text</label>
-          <input type="text" id="text" name="text" placeholder="Text">
-          <small>Curabitur consequat lacus at lacus porta finibus.</small>
+      <details>
+        <summary>Reuse other JSCAD designs</summary>
+        <div role="group">
+          <img src="images/jscad.parts.example.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            Find a design at <a href="https://www.npmjs.com/search?q=keywords%3Ajscad" target="_blank">NPM</a>, and import it.
+            Then use the imported design to create any number of parts.
+            <br>
+            Here's the file for the Box design <a href="projects/jscad.parts.example.js" download>Download</a>
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
+      </details>
+    </section>
 
-          <!-- Select -->
-          <label for="select">Select</label>
-          <select id="select" name="select" required>
-            <option value="" selected>Select…</option>
-            <option>…</option>
-          </select>
+    <hr/>
 
-          <!-- File browser -->
-          <label for="file"
-            >File browser
-            <input type="file" id="file" name="file">
-          </label>
+    <section class="container">
+      <h2>Export designs for printing</h2>
+      <details>
+        <summary>Export STL meshes for simple 3D printing</summary>
+        <div role="group">
+          <img src="images/export.stl.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            All 3D slicers support STL meshes.
+            Simply select STL from the list of supported formats and export.
+            You can try this by loading the Parametric Gear example.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
+      </details>
 
-          <!-- Range slider control -->
-          <label for="range"
-            >Range slider
-            <input type="range" min="0" max="100" value="50" id="range" name="range">
-          </label>
+      <details>
+        <summary>Export 3MF packages for multi-color 3D printing</summary>
+        <div role="group">
+          <img src="images/jscad.colors.example.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            Many 3D slicers support 3MF packages, which allow multi-part, multi-color 3D printing.
+            Simply select 3MF from the list of supported formats, and export.
+            <br>
+            Here's the file for the Nameplate design <a href="projects/jscad.colors.example.js" download>Download</a>
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
+      </details>
 
-          <!-- States -->
-          <div class="grid">
-            <label for="valid">
-              Valid
-              <input type="text" id="valid" name="valid" placeholder="Valid" aria-invalid="false">
-            </label>
-            <label for="invalid">
-              Invalid
-              <input
-                type="text"
-                id="invalid"
-                name="invalid"
-                placeholder="Invalid"
-                aria-invalid="true"
-              >
-            </label>
-            <label for="disabled">
-              Disabled
-              <input type="text" id="disabled" name="disabled" placeholder="Disabled" disabled>
-            </label>
-          </div>
+      </details>
 
-          <div class="grid">
-            <!-- Date-->
-            <label for="date"
-              >Date
-              <input type="date" id="date" name="date">
-            </label>
-
-            <!-- Time-->
-            <label for="time"
-              >Time
-              <input type="time" id="time" name="time">
-            </label>
-
-            <!-- Color-->
-            <label for="color"
-              >Color
-              <input type="color" id="color" name="color" value="#0eaaaa">
-            </label>
-          </div>
-
-          <div class="grid">
-            <!-- Checkboxes -->
-            <fieldset>
-              <legend><strong>Checkboxes</strong></legend>
-              <label for="checkbox-1">
-                <input type="checkbox" id="checkbox-1" name="checkbox-1" checked>
-                Checkbox
-              </label>
-              <label for="checkbox-2">
-                <input type="checkbox" id="checkbox-2" name="checkbox-2">
-                Checkbox
-              </label>
-            </fieldset>
-
-            <!-- Radio buttons -->
-            <fieldset>
-              <legend><strong>Radio buttons</strong></legend>
-              <label for="radio-1">
-                <input type="radio" id="radio-1" name="radio" value="radio-1" checked>
-                Radio button
-              </label>
-              <label for="radio-2">
-                <input type="radio" id="radio-2" name="radio" value="radio-2">
-                Radio button
-              </label>
-            </fieldset>
-
-            <!-- Switch -->
-            <fieldset>
-              <legend><strong>Switches</strong></legend>
-              <label for="switch-1">
-                <input type="checkbox" id="switch-1" name="switch-1" role="switch" checked>
-                Switch
-              </label>
-              <label for="switch-2">
-                <input type="checkbox" id="switch-2" name="switch-2" role="switch">
-                Switch
-              </label>
-            </fieldset>
-          </div>
-
-          <!-- Buttons -->
-          <input type="reset" value="Reset" onclick="event.preventDefault()">
-          <input type="submit" value="Submit" onclick="event.preventDefault()">
-        </form>
-      </section>
-      <!-- ./ Form elements-->
-
-      <!-- Tables -->
-      <section id="tables">
-        <h2>Tables</h2>
+      <details>
+        <summary>Supported formats</summary>
+        <p style="margin:5px">
+          JSCAD supports all standard file formats for 3D printing, mesh exchange, and design sharing.
+        </p>
         <div class="overflow-auto">
           <table class="striped">
             <thead>
               <tr>
-                <th scope="col">#</th>
-                <th scope="col">Heading</th>
-                <th scope="col">Heading</th>
-                <th scope="col">Heading</th>
-                <th scope="col">Heading</th>
-                <th scope="col">Heading</th>
-                <th scope="col">Heading</th>
-                <th scope="col">Heading</th>
+                <th scope="col">Format</th>
+                <th scope="col">Notes</th>
+                <th scope="col">Reference</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <th scope="row">1</th>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
+                <td>AMF</td>
+                <td>Additive Manufacturing format for 3D objects</td>
+                <td><a href="https://en.wikipedia.org/wiki/Additive_Manufacturing_File_Format" target="_blank" class="secondary">Wikipedia: AMF<a></td>
               </tr>
               <tr>
-                <th scope="row">2</th>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
+                <td>DXF</td>
+                <td>AutoCad Drawing Interchange format for 2D and 3D objects</td>
+                <td><a href="https://en.wikipedia.org/wiki/AutoCAD_DXF" target="_blank" class="secondary">Wikipedia: DXF<a></td>
               </tr>
               <tr>
-                <th scope="row">3</th>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
-                <td>Cell</td>
+                <td>JSON</td>
+                <td>JSON (JavaScript Object Notation) is a lightweight data-interchange format</td>
+                <td><a href="https://www.json.org/json-en.html" target="_blank" class="secondary">JSON.org<a></td>
+              </tr>
+              <tr>
+                <td>OBJ</td>
+                <td>Wavefront Geometry File format </td>
+                <td><a href="https://en.wikipedia.org/wiki/Wavefront_.obj_file" target="_blank" class="secondary">Wikipedia: OBJ<a></td>
+              </tr>
+              <tr>
+                <td>STL</td>
+                <td>STL format for the surface geometry of 3D objects</td>
+                <td><a href="https://en.wikipedia.org/wiki/STL_(file_format)" target="_blank" class="secondary">Wikipedia: STL<a></td>
+              </tr>
+              <tr>
+                <td>SVG</td>
+                <td>Scalable Vector Graphics for 2D objects </td>
+                <td><a href="https://www.w3.org/TR/SVG/" target="_blank" class="secondary">SVG Standard<a></td>
+              </tr>
+              <tr>
+                <td>X3D</td>
+                <td>Web3D format for 3D objects</td>
+                <td><a href="http://www.web3d.org/x3d/what-x3d" target="_blank" class="secondary">Web3D.org<a></td>
+              </tr>
+              <tr>
+                <td>3MF</td>
+                <td>3MF format for 3D printing</td>
+                <td><a href="https://3mf.io/" target="_blank" class="secondary">3MF.io<a></td>
               </tr>
             </tbody>
           </table>
         </div>
-      </section>
-      <!-- ./ Tables -->
+      </details>
+    </section>
 
-      <!-- Modal -->
-      <section id="modal">
-        <h2>Modal</h2>
-        <button class="contrast" data-target="modal-example" onclick="toggleModal(event)">
-          Launch demo modal
-        </button>
-      </section>
-      <!-- ./ Modal -->
+    <hr/>
 
-      <!-- Accordions -->
-      <section id="accordions">
-        <h2>Accordions</h2>
-        <details>
-          <summary>Accordion 1</summary>
-          <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Pellentesque urna diam,
-            tincidunt nec porta sed, auctor id velit. Etiam venenatis nisl ut orci consequat, vitae
-            tempus quam commodo. Nulla non mauris ipsum. Aliquam eu posuere orci. Nulla convallis
-            lectus rutrum quam hendrerit, in facilisis elit sollicitudin. Mauris pulvinar pulvinar
-            mi, dictum tristique elit auctor quis. Maecenas ac ipsum ultrices, porta turpis sit
-            amet, congue turpis.
+    <section class="container">
+      <h2>Create complex 3D designs</h2>
+      <details>
+        <summary>Create projects with multiple parts</summary>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            Need more? Complex designs always require parts. 
+            JSCAD supports folders which can have any number of parts. 
+            Assemble or create the parts, drop them into a folder. and use them to create a super design. 
           </p>
-        </details>
-        <details open>
-          <summary>Accordion 2</summary>
-          <ul>
-            <li>Vestibulum id elit quis massa interdum sodales.</li>
-            <li>Nunc quis eros vel odio pretium tincidunt nec quis neque.</li>
-            <li>Quisque sed eros non eros ornare elementum.</li>
-            <li>Cras sed libero aliquet, porta dolor quis, dapibus ipsum.</li>
-          </ul>
-        </details>
-      </section>
-      <!-- ./ Accordions -->
+          <p style="width:100px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
+      </details>
 
-      <!-- Article-->
-      <article id="article">
-        <h2>Article</h2>
-        <p>
-          Nullam dui arcu, malesuada et sodales eu, efficitur vitae dolor. Sed ultricies dolor non
-          ante vulputate hendrerit. Vivamus sit amet suscipit sapien. Nulla iaculis eros a elit
-          pharetra egestas. Nunc placerat facilisis cursus. Sed vestibulum metus eget dolor pharetra
-          rutrum.
-        </p>
-        <footer>
-          <small>Duis nec elit placerat, suscipit nibh quis, finibus neque.</small>
-        </footer>
-      </article>
-      <!-- ./ Article-->
+      <details>
+        <summary>Use STL, Fonts, SVG files inside designs</summary>
+        <div role="group">
+          <img src="images/spinners.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            Grab any STL file from Thingiverse or Printables, and use the STL mesh (shape) in designs.
+            Move it, join it, or cut it -- it's all possible.
+            <br>
+            Here's the Spinners project to get started <a href="projects/spinners.zip" download>Download</a>
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
 
-      <!-- Group -->
-      <section id="group">
-        <h2>Group</h2>
-        <form>
-          <fieldset role="group">
-            <input name="email" type="email" placeholder="Enter your email" autocomplete="email">
-            <input type="submit" value="Subscribe">
-          </fieldset>
-        </form>
-      </section>
-      <!-- ./ Group -->
+        <div role="group">
+          <img src="images/panda.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            SVG files can also be imported. Bring in a cool SVG image, extrude it to 3D,
+            and add the new shape to personalize designs.
+            <br>
+            Here's the Panda project to get started <a href="projects/panda.zip" download>Download</a>
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
+      </details>
 
-      <!-- Progress -->
-      <section id="progress">
-        <h2>Progress bar</h2>
-        <progress id="progress-1" value="25" max="100"></progress>
-        <progress id="progress-2"></progress>
-      </section>
-      <!-- ./ Progress -->
+      <details>
+        <summary>Include other Javascript libraries</summary>
+        <div role="group">
+          <img src="images/jscad.qrcode.example.png" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            There are no limitations. You can add any library, including those for math, statistics, image processing.
+            <br>
+            Checkout the file for the QRCODE design <a href="projects/jscad.qrcode.example.js" download>Download</a>
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
+      </details>
+    </section>
 
-      <!-- Loading -->
-      <section id="loading">
-        <h2>Loading</h2>
-        <article aria-busy="true"></article>
-        <button aria-busy="true">Please wait…</button>
-      </section>
-      <!-- ./ Loading -->
-    </main>
-    <!-- ./ Main -->
+    <hr/>
 
-    <!-- Footer -->
-    <footer class="container">
-      <small
-        >Built with <a href="https://picocss.com">Pico</a> •
-        <a href="https://github.com/picocss/examples/blob/master/v2-html/index.html"
-          >Source code</a
-        ></small
-      >
+    <section class="container">
+      <h2>Do even more with JSCAD</h2>
+      <details>
+        <summary>Embed JSCAD in websites</summary>
+        <div role="group">
+          <iframe src="https://mod.seblee.me/" title="Prusa Face Shield RC3 Modifier" style="width:300px;max-width:50%;margin:10px"></iframe>
+          <p style="margin:5px">
+            Create a simple website using the website components of JSCAD.
+          </p>
+          <p style="width:100px;;margin:5px;"><a href="https://mod.seblee.me/" target="_blank" class="secondary">Jump to site</a></p>
+        </div>
+
+        <div role="group">
+          <iframe src="https://rcplanediy.com/" title="RC Plane DIY" style="margin:10px"></iframe>
+          <p style="margin:5px">
+            Create a custom website using the core components of JSCAD.
+          </p>
+          <p style="width:150px;;margin:5px;"><a href="https://rcplanediy.com/" target="_blank" class="secondary">Jump to site</a></p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Use JSCAD in command line tools</summary>
+        <div role="group">
+          <img src="images/OpenJSCAD01.jpg" style="width:100px;max-width:10%;height:auto;margin:10px">
+          <p style="margin:5px">
+            tbw
+          </p>
+          <p style="width:150px;;margin:5px;"><a href="v2/" target="_blank" class="secondary">Try it</a></p>
+        </div>
+      </details>
+    </section>
+
+    <hr/>
+
+    <section class="container" style="text-align: center;">
+      <div>
+        <img src="logo.svg" style="width: 15%; height: 15%">
+      </div>
+      <h2>Join a community of thousands</h2>
+      <p>Jump online and chat with other designers and developers.</p>
+      <p>Share designs and learn how to do even more.</p>
+      <p class="grid">
+        <button onclick="window.open('forum.html', '_blank');">JSCAD User Forum</button>
+        <button onclick="window.open('discord.html', '_blank');" class="secondary">JSCAD Discord Forum</button>
+      </p>
+    </section>
+
+    <hr/>
+      <a href="easteregg.html" style="color: transparent; text-decoration: none;">
+        Convert OpenSCAD to JSCAD
+      </a>
+    <hr/>
+
+    <footer id="footer" class="container">
+      <div class="grid">
+        <p><strong>About</strong></p>
+        <p><strong>Learn JSCAD</strong></p>
+        <p><strong>Community</strong></p>
+      </div>
+      <div class="grid">
+        <p><a href="https://github.com/jscad/OpenJSCAD.org" class="secondary" target="_blank">GitHub</a></p>
+        <p><a href="guide.html" class="secondary" target="_blank">Quick Start</a></p>
+        <p><a href="forum.html" class="secondary" target="_blank">User Forum</a></p>
+      </div>
+      <div class="grid">
+        <p><a href="https://github.com/jscad/OpenJSCAD.org/blob/master/CODE_OF_CONDUCT.md" class="secondary" target="_blank">Code of Conduct</a></p>
+        <p><a href="guide.html" class="secondary" target="_blank">User Guide</a></p>
+        <p><a href="discord.html" class="secondary" target="_blank">Discord</a></p>
+      </div>
+      <div class="grid">
+        <p><a href="#" class="secondary" target="_blank">Contributors</a></p>
+        <p><a href="reference.html" class="secondary" target="_blank">API Reference</a></p>
+        <p><a href="#" class="secondary" target="_blank">Youtube</a></p>
+      </div>
     </footer>
-    <!-- ./ Footer -->
 
-    <!-- Modal example -->
-    <dialog id="modal-example">
-      <article>
-        <header>
-          <button
-            aria-label="Close"
-            rel="prev"
-            data-target="modal-example"
-            onclick="toggleModal(event)"
-          ></button>
-          <h3>Confirm your action!</h3>
-        </header>
-        <p>
-          Cras sit amet maximus risus. Pellentesque sodales odio sit amet augue finibus
-          pellentesque. Nullam finibus risus non semper euismod.
-        </p>
-        <footer>
-          <button
-            role="button"
-            class="secondary"
-            data-target="modal-example"
-            onclick="toggleModal(event)"
-          >
-            Cancel</button
-          ><button autofocus data-target="modal-example" onclick="toggleModal(event)">
-            Confirm
-          </button>
-        </footer>
-      </article>
-    </dialog>
-    <!-- ./ Modal example -->
-
-    <!-- Minimal theme switcher -->
-    <script src="js/minimal-theme-switcher.js"></script>
-
-    <!-- Modal -->
+    <!-- Modal for pulldowns -->
     <script src="js/modal.js"></script>
   </body>
 </html>

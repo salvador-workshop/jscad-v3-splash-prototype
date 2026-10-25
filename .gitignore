@@ -1,3 +1,7 @@
+# OS artifacts
+.DS_store
+*.swp
+
 # Logs
 logs
 *.log
